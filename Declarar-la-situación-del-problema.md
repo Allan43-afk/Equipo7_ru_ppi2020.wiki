@@ -1,0 +1,3 @@
+# 2. Declaración de la situación, problema u oportunidad.
+El problema es que los estudiantes de la institución educativa república no cumplen las normas de convivencia, cómo el respeto por las ideas de los compañeros, no se escuchan entre ellos, le contestan a los profesores, no acatan las normas del manual de convivencia y muchos de los casos de esta problemática recaen en el comité de convivencia y solución de conflictos y muchas veces muchos de ellos son suspendidos.
+Esto pasa porque ellos no están acostumbrados a compartir mucho con otras personas que no piensan igual que los otros y esto lleva a que los maestros o rectores busquen otras alternativas para la convivencia.
