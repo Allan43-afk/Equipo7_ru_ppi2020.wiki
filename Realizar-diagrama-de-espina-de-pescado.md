@@ -1,1 +1,1 @@
-![](https://github.com/Allan43-afk/Equipo7_ru_ppi2020/blob/master/pescado.png)
+![](https://github.com/Allan43-afk/imagenesorg/blob/main/diagrama%20de%20espina%20de%20pescado.png)
