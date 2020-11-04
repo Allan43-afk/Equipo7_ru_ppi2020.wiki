@@ -1,1 +1,1 @@
-![](https://github.com/Allan43-afk/Equipo7_ru_ppi2020/blob/master/WhatsApp%20Image%202020-08-10%20at%2012.14.41.jpeg)
+![](https://github.com/Allan43-afk/imagenesorg/blob/main/Historia%20de%20usuario%20bien%20hecha.png)
