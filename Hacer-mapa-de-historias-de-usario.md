@@ -1,1 +1,5 @@
-![](https://github.com/Allan43-afk/imagenesorg/blob/main/Historia%20de%20usuario%20bien%20hecha.png)
+![](https://github.com/Allan43-afk/imagenesorg/blob/main/WhatsApp%20Image%202020-11-16%20at%208.21.30%20PM.jpeg)
+![](https://github.com/Allan43-afk/imagenesorg/blob/main/WhatsApp%20Image%202020-11-16%20at%208.21.35%20PM.jpeg)
+![](https://github.com/Allan43-afk/imagenesorg/blob/main/WhatsApp%20Image%202020-11-16%20at%208.22.53%20PM.jpeg)
+![](https://github.com/Allan43-afk/imagenesorg/blob/main/WhatsApp%20Image%202020-11-16%20at%208.25.27%20PM.jpeg)
+![](https://github.com/Allan43-afk/imagenesorg/blob/main/WhatsApp%20Image%202020-11-16%20at%208.26.56%20PM.jpeg)
