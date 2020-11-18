@@ -1,1 +1,1 @@
-terminada
+https://equipo7-ru-ppi2020.vercel.app/
